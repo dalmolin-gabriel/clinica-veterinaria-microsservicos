@@ -1,0 +1,28 @@
+{
+  "clientName": "Thunder Client",
+  "environmentName": "Local",
+  "dateExported": "2026-11-27T11:22:31.000Z",
+  "version": "1.1",
+  "folder": "",
+  "_id": "bf5a111e-136c-4144-8bb2-723ec90518af",
+  "name": "Local",
+  "default": false,
+  "data": [
+    {
+      "name": "url_tutores",
+      "value": "http://127.0.0.1:5001"
+    },
+    {
+      "name": "url_pets",
+      "value": "http://127.0.0.1:5002"
+    },
+    {
+      "name": "url_veterinarios",
+      "value": "http://127.0.0.1:5003"
+    },
+    {
+      "name": "url_consultas",
+      "value": "http://127.0.0.1:5004"
+    }
+  ]
+}

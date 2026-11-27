@@ -1,0 +1,28 @@
+{
+  "clientName": "Thunder Client",
+  "environmentName": "Render",
+  "dateExported": "2026-11-27T11:22:31.000Z",
+  "version": "1.1",
+  "folder": "",
+  "_id": "d7d48794-fd80-4d53-876d-70c7599667ec",
+  "name": "Render",
+  "default": false,
+  "data": [
+    {
+      "name": "url_tutores",
+      "value": "https://clinica-tutores.onrender.com"
+    },
+    {
+      "name": "url_pets",
+      "value": "https://clinica-pets.onrender.com"
+    },
+    {
+      "name": "url_veterinarios",
+      "value": "https://clinica-veterinarios.onrender.com"
+    },
+    {
+      "name": "url_consultas",
+      "value": "https://clinica-consultas.onrender.com"
+    }
+  ]
+}

@@ -1,0 +1,848 @@
+{
+  "clientName": "Thunder Client",
+  "collectionName": "Clínica Veterinária - Microsserviços",
+  "collectionId": "618a8b8b-0ae7-4b94-ba4f-29916b6f198c",
+  "dateExported": "2026-11-27T11:22:31.000Z",
+  "version": "1.2",
+  "folders": [
+    {
+      "_id": "0267158f-3583-41ff-872a-c9995d9780bf",
+      "name": "1 - Tutores (5001)",
+      "containerId": "",
+      "created": "2026-11-27T11:22:31.000Z",
+      "sortNum": 10000
+    },
+    {
+      "_id": "e31bc93f-2f91-46aa-b8d6-e978a42b65d8",
+      "name": "2 - Pets (5002)",
+      "containerId": "",
+      "created": "2026-11-27T11:22:31.000Z",
+      "sortNum": 20000
+    },
+    {
+      "_id": "351be77d-df11-4b29-87c3-b7fb447e61b0",
+      "name": "3 - Veterinários (5003)",
+      "containerId": "",
+      "created": "2026-11-27T11:22:31.000Z",
+      "sortNum": 30000
+    },
+    {
+      "_id": "337b2678-9cdf-430a-a2fa-64b5632388b5",
+      "name": "4 - Integrações",
+      "containerId": "",
+      "created": "2026-11-27T11:22:31.000Z",
+      "sortNum": 40000
+    },
+    {
+      "_id": "6dc28575-5e42-45f9-9049-4f1ffd668a57",
+      "name": "5 - Consultas (5004)",
+      "containerId": "",
+      "created": "2026-11-27T11:22:31.000Z",
+      "sortNum": 50000
+    }
+  ],
+  "requests": [
+    {
+      "_id": "dbe1ae9d-9cd4-450c-af4c-ef26bee76704",
+      "colId": "618a8b8b-0ae7-4b94-ba4f-29916b6f198c",
+      "containerId": "0267158f-3583-41ff-872a-c9995d9780bf",
+      "name": "Health",
+      "url": "{{url_tutores}}/health",
+      "method": "GET",
+      "sortNum": 10000,
+      "created": "2026-11-27T11:22:31.000Z",
+      "modified": "2026-11-27T11:22:31.000Z",
+      "headers": [],
+      "tests": []
+    },
+    {
+      "_id": "d8ff5543-85d8-4881-9808-5f261eecd7f2",
+      "colId": "618a8b8b-0ae7-4b94-ba4f-29916b6f198c",
+      "containerId": "0267158f-3583-41ff-872a-c9995d9780bf",
+      "name": "Listar tutores",
+      "url": "{{url_tutores}}/tutores",
+      "method": "GET",
+      "sortNum": 20000,
+      "created": "2026-11-27T11:22:31.000Z",
+      "modified": "2026-11-27T11:22:31.000Z",
+      "headers": [],
+      "tests": []
+    },
+    {
+      "_id": "e11fa41a-24d1-4ebd-99f3-04a09fa76c6a",
+      "colId": "618a8b8b-0ae7-4b94-ba4f-29916b6f198c",
+      "containerId": "0267158f-3583-41ff-872a-c9995d9780bf",
+      "name": "Listar tutores ativos",
+      "url": "{{url_tutores}}/tutores?ativo=true",
+      "method": "GET",
+      "sortNum": 30000,
+      "created": "2026-11-27T11:22:31.000Z",
+      "modified": "2026-11-27T11:22:31.000Z",
+      "headers": [],
+      "tests": []
+    },
+    {
+      "_id": "a5755923-ff41-4b77-a90d-15020339702a",
+      "colId": "618a8b8b-0ae7-4b94-ba4f-29916b6f198c",
+      "containerId": "0267158f-3583-41ff-872a-c9995d9780bf",
+      "name": "Buscar tutor 1",
+      "url": "{{url_tutores}}/tutores/1",
+      "method": "GET",
+      "sortNum": 40000,
+      "created": "2026-11-27T11:22:31.000Z",
+      "modified": "2026-11-27T11:22:31.000Z",
+      "headers": [],
+      "tests": []
+    },
+    {
+      "_id": "a1723ad7-2461-49f6-a1a2-9b9c310fe05c",
+      "colId": "618a8b8b-0ae7-4b94-ba4f-29916b6f198c",
+      "containerId": "0267158f-3583-41ff-872a-c9995d9780bf",
+      "name": "Cadastrar tutor",
+      "url": "{{url_tutores}}/tutores",
+      "method": "POST",
+      "sortNum": 50000,
+      "created": "2026-11-27T11:22:31.000Z",
+      "modified": "2026-11-27T11:22:31.000Z",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"nome\": \"Eduarda Ramos\",\n  \"cpf\": \"555.555.555-55\",\n  \"telefone\": \"(48) 99955-5555\",\n  \"email\": \"eduarda@email.com\"\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "4022d78b-d9a6-4cda-81a1-b617e8fb77ee",
+      "colId": "618a8b8b-0ae7-4b94-ba4f-29916b6f198c",
+      "containerId": "0267158f-3583-41ff-872a-c9995d9780bf",
+      "name": "Atualizar tutor 5",
+      "url": "{{url_tutores}}/tutores/5",
+      "method": "PUT",
+      "sortNum": 60000,
+      "created": "2026-11-27T11:22:31.000Z",
+      "modified": "2026-11-27T11:22:31.000Z",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"telefone\": \"(48) 98888-0000\"\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "59993042-bce2-468a-8f9f-55390d3d08d3",
+      "colId": "618a8b8b-0ae7-4b94-ba4f-29916b6f198c",
+      "containerId": "0267158f-3583-41ff-872a-c9995d9780bf",
+      "name": "Extrato do tutor 1",
+      "url": "{{url_tutores}}/tutores/1/lancamentos",
+      "method": "GET",
+      "sortNum": 70000,
+      "created": "2026-11-27T11:22:31.000Z",
+      "modified": "2026-11-27T11:22:31.000Z",
+      "headers": [],
+      "tests": []
+    },
+    {
+      "_id": "e00c7863-8f69-435f-a14d-7dc4810604f6",
+      "colId": "618a8b8b-0ae7-4b94-ba4f-29916b6f198c",
+      "containerId": "0267158f-3583-41ff-872a-c9995d9780bf",
+      "name": "Lançar valor no saldo (manual)",
+      "url": "{{url_tutores}}/tutores/1/saldo",
+      "method": "PATCH",
+      "sortNum": 80000,
+      "created": "2026-11-27T11:22:31.000Z",
+      "modified": "2026-11-27T11:22:31.000Z",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"valor\": 50.0,\n  \"descricao\": \"Banho e tosa\"\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "f2f2ec43-3f9b-4ef4-a596-005e7de4e99b",
+      "colId": "618a8b8b-0ae7-4b94-ba4f-29916b6f198c",
+      "containerId": "0267158f-3583-41ff-872a-c9995d9780bf",
+      "name": "Remover tutor 5",
+      "url": "{{url_tutores}}/tutores/5",
+      "method": "DELETE",
+      "sortNum": 90000,
+      "created": "2026-11-27T11:22:31.000Z",
+      "modified": "2026-11-27T11:22:31.000Z",
+      "headers": [],
+      "tests": []
+    },
+    {
+      "_id": "fa672d31-4558-4639-9780-d0efaadf51bd",
+      "colId": "618a8b8b-0ae7-4b94-ba4f-29916b6f198c",
+      "containerId": "e31bc93f-2f91-46aa-b8d6-e978a42b65d8",
+      "name": "Health",
+      "url": "{{url_pets}}/health",
+      "method": "GET",
+      "sortNum": 10000,
+      "created": "2026-11-27T11:22:31.000Z",
+      "modified": "2026-11-27T11:22:31.000Z",
+      "headers": [],
+      "tests": []
+    },
+    {
+      "_id": "42468a2d-2ffc-430d-95b3-f896bc42805f",
+      "colId": "618a8b8b-0ae7-4b94-ba4f-29916b6f198c",
+      "containerId": "e31bc93f-2f91-46aa-b8d6-e978a42b65d8",
+      "name": "Listar pets",
+      "url": "{{url_pets}}/pets",
+      "method": "GET",
+      "sortNum": 20000,
+      "created": "2026-11-27T11:22:31.000Z",
+      "modified": "2026-11-27T11:22:31.000Z",
+      "headers": [],
+      "tests": []
+    },
+    {
+      "_id": "10dbedbf-eb94-425f-9775-f0cd265e85d5",
+      "colId": "618a8b8b-0ae7-4b94-ba4f-29916b6f198c",
+      "containerId": "e31bc93f-2f91-46aa-b8d6-e978a42b65d8",
+      "name": "Listar pets do tutor 1",
+      "url": "{{url_pets}}/pets?tutor_id=1",
+      "method": "GET",
+      "sortNum": 30000,
+      "created": "2026-11-27T11:22:31.000Z",
+      "modified": "2026-11-27T11:22:31.000Z",
+      "headers": [],
+      "tests": []
+    },
+    {
+      "_id": "f4cebc6f-3347-4c7f-bfde-36f4493c49f1",
+      "colId": "618a8b8b-0ae7-4b94-ba4f-29916b6f198c",
+      "containerId": "e31bc93f-2f91-46aa-b8d6-e978a42b65d8",
+      "name": "Buscar pet 1 sem tutor",
+      "url": "{{url_pets}}/pets/1?incluir_tutor=false",
+      "method": "GET",
+      "sortNum": 40000,
+      "created": "2026-11-27T11:22:31.000Z",
+      "modified": "2026-11-27T11:22:31.000Z",
+      "headers": [],
+      "tests": []
+    },
+    {
+      "_id": "18d6af39-8841-430b-ad43-5b2f435a155c",
+      "colId": "618a8b8b-0ae7-4b94-ba4f-29916b6f198c",
+      "containerId": "e31bc93f-2f91-46aa-b8d6-e978a42b65d8",
+      "name": "Cadastrar pet",
+      "url": "{{url_pets}}/pets",
+      "method": "POST",
+      "sortNum": 50000,
+      "created": "2026-11-27T11:22:31.000Z",
+      "modified": "2026-11-27T11:22:31.000Z",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"nome\": \"Bidu\",\n  \"especie\": \"cachorro\",\n  \"raca\": \"Beagle\",\n  \"data_nascimento\": \"2023-05-20\",\n  \"peso_kg\": 12.5,\n  \"tutor_id\": 3\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "f1dfa3b1-ed1a-47d4-9d41-de27dfe3bf21",
+      "colId": "618a8b8b-0ae7-4b94-ba4f-29916b6f198c",
+      "containerId": "e31bc93f-2f91-46aa-b8d6-e978a42b65d8",
+      "name": "Atualizar pet 6",
+      "url": "{{url_pets}}/pets/6",
+      "method": "PUT",
+      "sortNum": 60000,
+      "created": "2026-11-27T11:22:31.000Z",
+      "modified": "2026-11-27T11:22:31.000Z",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"peso_kg\": 13.1\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "53bea915-e2cf-4ac8-a308-7aa794de7033",
+      "colId": "618a8b8b-0ae7-4b94-ba4f-29916b6f198c",
+      "containerId": "e31bc93f-2f91-46aa-b8d6-e978a42b65d8",
+      "name": "Remover pet 6",
+      "url": "{{url_pets}}/pets/6",
+      "method": "DELETE",
+      "sortNum": 70000,
+      "created": "2026-11-27T11:22:31.000Z",
+      "modified": "2026-11-27T11:22:31.000Z",
+      "headers": [],
+      "tests": []
+    },
+    {
+      "_id": "0b7248d4-3d85-44c4-9a70-f6390d1cab4f",
+      "colId": "618a8b8b-0ae7-4b94-ba4f-29916b6f198c",
+      "containerId": "351be77d-df11-4b29-87c3-b7fb447e61b0",
+      "name": "Health",
+      "url": "{{url_veterinarios}}/health",
+      "method": "GET",
+      "sortNum": 10000,
+      "created": "2026-11-27T11:22:31.000Z",
+      "modified": "2026-11-27T11:22:31.000Z",
+      "headers": [],
+      "tests": []
+    },
+    {
+      "_id": "c5826f67-bebe-421a-ad3f-bc697b52c4b7",
+      "colId": "618a8b8b-0ae7-4b94-ba4f-29916b6f198c",
+      "containerId": "351be77d-df11-4b29-87c3-b7fb447e61b0",
+      "name": "Listar veterinários",
+      "url": "{{url_veterinarios}}/veterinarios",
+      "method": "GET",
+      "sortNum": 20000,
+      "created": "2026-11-27T11:22:31.000Z",
+      "modified": "2026-11-27T11:22:31.000Z",
+      "headers": [],
+      "tests": []
+    },
+    {
+      "_id": "d04fcd54-1adb-4361-990f-2f4f82580393",
+      "colId": "618a8b8b-0ae7-4b94-ba4f-29916b6f198c",
+      "containerId": "351be77d-df11-4b29-87c3-b7fb447e61b0",
+      "name": "Filtrar por especialidade",
+      "url": "{{url_veterinarios}}/veterinarios?especialidade=felinos",
+      "method": "GET",
+      "sortNum": 30000,
+      "created": "2026-11-27T11:22:31.000Z",
+      "modified": "2026-11-27T11:22:31.000Z",
+      "headers": [],
+      "tests": []
+    },
+    {
+      "_id": "caab4bff-b196-4f28-b712-853210f7ee0d",
+      "colId": "618a8b8b-0ae7-4b94-ba4f-29916b6f198c",
+      "containerId": "351be77d-df11-4b29-87c3-b7fb447e61b0",
+      "name": "Buscar veterinário 1",
+      "url": "{{url_veterinarios}}/veterinarios/1",
+      "method": "GET",
+      "sortNum": 40000,
+      "created": "2026-11-27T11:22:31.000Z",
+      "modified": "2026-11-27T11:22:31.000Z",
+      "headers": [],
+      "tests": []
+    },
+    {
+      "_id": "15778cb7-15d2-4836-821f-9fe231aa9b6a",
+      "colId": "618a8b8b-0ae7-4b94-ba4f-29916b6f198c",
+      "containerId": "351be77d-df11-4b29-87c3-b7fb447e61b0",
+      "name": "Cadastrar veterinário",
+      "url": "{{url_veterinarios}}/veterinarios",
+      "method": "POST",
+      "sortNum": 50000,
+      "created": "2026-11-27T11:22:31.000Z",
+      "modified": "2026-11-27T11:22:31.000Z",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"nome\": \"Juliana Nunes\",\n  \"crmv\": \"SC-50505\",\n  \"especialidade\": \"Cardiologia\",\n  \"valor_consulta\": 260.0\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "58e00970-4e34-4c4e-9b5c-b7a0742aa6c2",
+      "colId": "618a8b8b-0ae7-4b94-ba4f-29916b6f198c",
+      "containerId": "351be77d-df11-4b29-87c3-b7fb447e61b0",
+      "name": "Atualizar veterinário 5",
+      "url": "{{url_veterinarios}}/veterinarios/5",
+      "method": "PUT",
+      "sortNum": 60000,
+      "created": "2026-11-27T11:22:31.000Z",
+      "modified": "2026-11-27T11:22:31.000Z",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"valor_consulta\": 240.0\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "c8631eb4-2267-4418-8fdf-a27be42d757e",
+      "colId": "618a8b8b-0ae7-4b94-ba4f-29916b6f198c",
+      "containerId": "351be77d-df11-4b29-87c3-b7fb447e61b0",
+      "name": "Remover veterinário 5",
+      "url": "{{url_veterinarios}}/veterinarios/5",
+      "method": "DELETE",
+      "sortNum": 70000,
+      "created": "2026-11-27T11:22:31.000Z",
+      "modified": "2026-11-27T11:22:31.000Z",
+      "headers": [],
+      "tests": []
+    },
+    {
+      "_id": "4241b586-6c8e-495f-b4f6-d0fbe21c5f83",
+      "colId": "618a8b8b-0ae7-4b94-ba4f-29916b6f198c",
+      "containerId": "337b2678-9cdf-430a-a2fa-64b5632388b5",
+      "name": "Busca 1 - Pet com dados do tutor (Pets -> Tutores)",
+      "url": "{{url_pets}}/pets/1",
+      "method": "GET",
+      "sortNum": 10000,
+      "created": "2026-11-27T11:22:31.000Z",
+      "modified": "2026-11-27T11:22:31.000Z",
+      "headers": [],
+      "tests": []
+    },
+    {
+      "_id": "7cac4d2a-b576-41fd-995f-282100f319ec",
+      "colId": "618a8b8b-0ae7-4b94-ba4f-29916b6f198c",
+      "containerId": "337b2678-9cdf-430a-a2fa-64b5632388b5",
+      "name": "Busca 1 - Cadastro de pet valida tutor inativo (erro 422)",
+      "url": "{{url_pets}}/pets",
+      "method": "POST",
+      "sortNum": 20000,
+      "created": "2026-11-27T11:22:31.000Z",
+      "modified": "2026-11-27T11:22:31.000Z",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"nome\": \"Faísca\",\n  \"especie\": \"gato\",\n  \"tutor_id\": 4\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "806e8b22-cf04-426f-904a-32658690dbce",
+      "colId": "618a8b8b-0ae7-4b94-ba4f-29916b6f198c",
+      "containerId": "337b2678-9cdf-430a-a2fa-64b5632388b5",
+      "name": "Busca 2 - Agendar consulta valida pet e veterinário (Consultas -> Pets / Veterinários)",
+      "url": "{{url_consultas}}/consultas",
+      "method": "POST",
+      "sortNum": 30000,
+      "created": "2026-11-27T11:22:31.000Z",
+      "modified": "2026-11-27T11:22:31.000Z",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"pet_id\": 1,\n  \"veterinario_id\": 2,\n  \"data_hora\": \"2027-03-10T14:30\",\n  \"motivo\": \"Coceira e queda de pelo\"\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "d486fedc-f710-45ca-b382-b35b366d5b30",
+      "colId": "618a8b8b-0ae7-4b94-ba4f-29916b6f198c",
+      "containerId": "337b2678-9cdf-430a-a2fa-64b5632388b5",
+      "name": "Busca 2 - Pet inativo (erro 422)",
+      "url": "{{url_consultas}}/consultas",
+      "method": "POST",
+      "sortNum": 40000,
+      "created": "2026-11-27T11:22:31.000Z",
+      "modified": "2026-11-27T11:22:31.000Z",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"pet_id\": 5,\n  \"veterinario_id\": 1,\n  \"data_hora\": \"2027-03-11T10:00\",\n  \"motivo\": \"Check-up\"\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "3282956f-6311-49dc-a11d-8cf65225135c",
+      "colId": "618a8b8b-0ae7-4b94-ba4f-29916b6f198c",
+      "containerId": "337b2678-9cdf-430a-a2fa-64b5632388b5",
+      "name": "Busca 2 - Veterinário inativo (erro 422)",
+      "url": "{{url_consultas}}/consultas",
+      "method": "POST",
+      "sortNum": 50000,
+      "created": "2026-11-27T11:22:31.000Z",
+      "modified": "2026-11-27T11:22:31.000Z",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"pet_id\": 2,\n  \"veterinario_id\": 4,\n  \"data_hora\": \"2027-03-11T10:00\",\n  \"motivo\": \"Check-up\"\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "669fed9b-170f-4419-9fc7-f8251d75bef6",
+      "colId": "618a8b8b-0ae7-4b94-ba4f-29916b6f198c",
+      "containerId": "337b2678-9cdf-430a-a2fa-64b5632388b5",
+      "name": "Busca 2 - Detalhe da consulta com pet e veterinário",
+      "url": "{{url_consultas}}/consultas/1",
+      "method": "GET",
+      "sortNum": 60000,
+      "created": "2026-11-27T11:22:31.000Z",
+      "modified": "2026-11-27T11:22:31.000Z",
+      "headers": [],
+      "tests": []
+    },
+    {
+      "_id": "38833b0f-91df-45c9-843e-01894bd32800",
+      "colId": "618a8b8b-0ae7-4b94-ba4f-29916b6f198c",
+      "containerId": "337b2678-9cdf-430a-a2fa-64b5632388b5",
+      "name": "Alteração - Conferir saldo do tutor 1 após agendar",
+      "url": "{{url_tutores}}/tutores/1",
+      "method": "GET",
+      "sortNum": 70000,
+      "created": "2026-11-27T11:22:31.000Z",
+      "modified": "2026-11-27T11:22:31.000Z",
+      "headers": [],
+      "tests": []
+    },
+    {
+      "_id": "203fee71-559c-498e-a66a-db822c7312cd",
+      "colId": "618a8b8b-0ae7-4b94-ba4f-29916b6f198c",
+      "containerId": "337b2678-9cdf-430a-a2fa-64b5632388b5",
+      "name": "Alteração - Agendar segunda consulta (cobra o tutor 2)",
+      "url": "{{url_consultas}}/consultas",
+      "method": "POST",
+      "sortNum": 80000,
+      "created": "2026-11-27T11:22:31.000Z",
+      "modified": "2026-11-27T11:22:31.000Z",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"pet_id\": 3,\n  \"veterinario_id\": 1,\n  \"data_hora\": \"2027-03-12T09:00\",\n  \"motivo\": \"Vacina anual\"\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "7183344f-3f94-4e3d-bdfb-4ed4f9d6791e",
+      "colId": "618a8b8b-0ae7-4b94-ba4f-29916b6f198c",
+      "containerId": "337b2678-9cdf-430a-a2fa-64b5632388b5",
+      "name": "Alteração - Pagar consulta 1 (abate saldo do tutor)",
+      "url": "{{url_consultas}}/consultas/1/pagar",
+      "method": "PATCH",
+      "sortNum": 90000,
+      "created": "2026-11-27T11:22:31.000Z",
+      "modified": "2026-11-27T11:22:31.000Z",
+      "headers": [],
+      "tests": []
+    },
+    {
+      "_id": "f1ff4de3-8442-4d2f-b303-9f5e7bb52aa3",
+      "colId": "618a8b8b-0ae7-4b94-ba4f-29916b6f198c",
+      "containerId": "337b2678-9cdf-430a-a2fa-64b5632388b5",
+      "name": "Alteração - Cancelar consulta 2 (estorno no saldo)",
+      "url": "{{url_consultas}}/consultas/2/cancelar",
+      "method": "PATCH",
+      "sortNum": 100000,
+      "created": "2026-11-27T11:22:31.000Z",
+      "modified": "2026-11-27T11:22:31.000Z",
+      "headers": [],
+      "tests": []
+    },
+    {
+      "_id": "89e54b16-7f96-4d9e-8d79-bd05a377e72f",
+      "colId": "618a8b8b-0ae7-4b94-ba4f-29916b6f198c",
+      "containerId": "337b2678-9cdf-430a-a2fa-64b5632388b5",
+      "name": "Alteração - Extrato do tutor 1",
+      "url": "{{url_tutores}}/tutores/1/lancamentos",
+      "method": "GET",
+      "sortNum": 110000,
+      "created": "2026-11-27T11:22:31.000Z",
+      "modified": "2026-11-27T11:22:31.000Z",
+      "headers": [],
+      "tests": []
+    },
+    {
+      "_id": "602d7406-eecd-4d65-8eab-b3a943fa05b0",
+      "colId": "618a8b8b-0ae7-4b94-ba4f-29916b6f198c",
+      "containerId": "337b2678-9cdf-430a-a2fa-64b5632388b5",
+      "name": "Falha - Desativar tutor 3",
+      "url": "{{url_tutores}}/tutores/3",
+      "method": "PUT",
+      "sortNum": 120000,
+      "created": "2026-11-27T11:22:31.000Z",
+      "modified": "2026-11-27T11:22:31.000Z",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"ativo\": false\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "d58c7be3-6a86-4b78-88dc-ba41528cd20a",
+      "colId": "618a8b8b-0ae7-4b94-ba4f-29916b6f198c",
+      "containerId": "337b2678-9cdf-430a-a2fa-64b5632388b5",
+      "name": "Falha - Agendar para tutor inativo (compensação desfaz a consulta)",
+      "url": "{{url_consultas}}/consultas",
+      "method": "POST",
+      "sortNum": 130000,
+      "created": "2026-11-27T11:22:31.000Z",
+      "modified": "2026-11-27T11:22:31.000Z",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"pet_id\": 4,\n  \"veterinario_id\": 3,\n  \"data_hora\": \"2027-03-15T11:00\",\n  \"motivo\": \"Vômitos\"\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "c605ba7e-4d44-4c72-b6c6-8a2d2275b719",
+      "colId": "618a8b8b-0ae7-4b94-ba4f-29916b6f198c",
+      "containerId": "337b2678-9cdf-430a-a2fa-64b5632388b5",
+      "name": "Falha - Reativar tutor 3",
+      "url": "{{url_tutores}}/tutores/3",
+      "method": "PUT",
+      "sortNum": 140000,
+      "created": "2026-11-27T11:22:31.000Z",
+      "modified": "2026-11-27T11:22:31.000Z",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"ativo\": true\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "f198c150-67d2-43db-bfc4-8a5b211ec689",
+      "colId": "618a8b8b-0ae7-4b94-ba4f-29916b6f198c",
+      "containerId": "337b2678-9cdf-430a-a2fa-64b5632388b5",
+      "name": "Falha - Conflito de horário (erro 409)",
+      "url": "{{url_consultas}}/consultas",
+      "method": "POST",
+      "sortNum": 150000,
+      "created": "2026-11-27T11:22:31.000Z",
+      "modified": "2026-11-27T11:22:31.000Z",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"pet_id\": 2,\n  \"veterinario_id\": 2,\n  \"data_hora\": \"2027-03-10T14:30\",\n  \"motivo\": \"Retorno\"\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "6b63dab0-a7fe-4845-b310-1b5fd95c73ff",
+      "colId": "618a8b8b-0ae7-4b94-ba4f-29916b6f198c",
+      "containerId": "337b2678-9cdf-430a-a2fa-64b5632388b5",
+      "name": "Fila - Eventos de saldo",
+      "url": "{{url_consultas}}/eventos",
+      "method": "GET",
+      "sortNum": 160000,
+      "created": "2026-11-27T11:22:31.000Z",
+      "modified": "2026-11-27T11:22:31.000Z",
+      "headers": [],
+      "tests": []
+    },
+    {
+      "_id": "f92aac48-fc70-4e4f-ba2e-63000e4c0e76",
+      "colId": "618a8b8b-0ae7-4b94-ba4f-29916b6f198c",
+      "containerId": "6dc28575-5e42-45f9-9049-4f1ffd668a57",
+      "name": "Health",
+      "url": "{{url_consultas}}/health",
+      "method": "GET",
+      "sortNum": 10000,
+      "created": "2026-11-27T11:22:31.000Z",
+      "modified": "2026-11-27T11:22:31.000Z",
+      "headers": [],
+      "tests": []
+    },
+    {
+      "_id": "6d754e34-279b-4935-bd7b-7b56ae67bf8b",
+      "colId": "618a8b8b-0ae7-4b94-ba4f-29916b6f198c",
+      "containerId": "6dc28575-5e42-45f9-9049-4f1ffd668a57",
+      "name": "Listar consultas",
+      "url": "{{url_consultas}}/consultas",
+      "method": "GET",
+      "sortNum": 20000,
+      "created": "2026-11-27T11:22:31.000Z",
+      "modified": "2026-11-27T11:22:31.000Z",
+      "headers": [],
+      "tests": []
+    },
+    {
+      "_id": "bed8312a-f17a-442b-b8cd-50ed8fb38636",
+      "colId": "618a8b8b-0ae7-4b94-ba4f-29916b6f198c",
+      "containerId": "6dc28575-5e42-45f9-9049-4f1ffd668a57",
+      "name": "Agendar consulta",
+      "url": "{{url_consultas}}/consultas",
+      "method": "POST",
+      "sortNum": 30000,
+      "created": "2026-11-27T11:22:31.000Z",
+      "modified": "2026-11-27T11:22:31.000Z",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"pet_id\": 2,\n  \"veterinario_id\": 3,\n  \"data_hora\": \"2027-03-20T15:00\",\n  \"motivo\": \"Consulta de rotina\"\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "407b0d2d-299d-40da-a82f-4b084bd2499b",
+      "colId": "618a8b8b-0ae7-4b94-ba4f-29916b6f198c",
+      "containerId": "6dc28575-5e42-45f9-9049-4f1ffd668a57",
+      "name": "Listar consultas agendadas",
+      "url": "{{url_consultas}}/consultas?status=agendada",
+      "method": "GET",
+      "sortNum": 40000,
+      "created": "2026-11-27T11:22:31.000Z",
+      "modified": "2026-11-27T11:22:31.000Z",
+      "headers": [],
+      "tests": []
+    },
+    {
+      "_id": "40c835ad-a944-475a-b00d-de8d83d181eb",
+      "colId": "618a8b8b-0ae7-4b94-ba4f-29916b6f198c",
+      "containerId": "6dc28575-5e42-45f9-9049-4f1ffd668a57",
+      "name": "Remarcar consulta 3",
+      "url": "{{url_consultas}}/consultas/3",
+      "method": "PUT",
+      "sortNum": 50000,
+      "created": "2026-11-27T11:22:31.000Z",
+      "modified": "2026-11-27T11:22:31.000Z",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"data_hora\": \"2027-03-10T16:00\",\n  \"observacoes\": \"Remarcada a pedido do tutor\"\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "974ff2e9-2527-4d29-9bab-afe3fb2f125d",
+      "colId": "618a8b8b-0ae7-4b94-ba4f-29916b6f198c",
+      "containerId": "6dc28575-5e42-45f9-9049-4f1ffd668a57",
+      "name": "Marcar consulta 3 como realizada",
+      "url": "{{url_consultas}}/consultas/3/realizar",
+      "method": "PATCH",
+      "sortNum": 60000,
+      "created": "2026-11-27T11:22:31.000Z",
+      "modified": "2026-11-27T11:22:31.000Z",
+      "headers": [
+        {
+          "name": "Content-Type",
+          "value": "application/json"
+        }
+      ],
+      "tests": [],
+      "body": {
+        "type": "json",
+        "raw": "{\n  \"observacoes\": \"Prescrito antialérgico\"\n}",
+        "form": []
+      }
+    },
+    {
+      "_id": "98d73ab6-e475-42b5-9e89-33ffb46b1e2d",
+      "colId": "618a8b8b-0ae7-4b94-ba4f-29916b6f198c",
+      "containerId": "6dc28575-5e42-45f9-9049-4f1ffd668a57",
+      "name": "Listar eventos da fila",
+      "url": "{{url_consultas}}/eventos",
+      "method": "GET",
+      "sortNum": 70000,
+      "created": "2026-11-27T11:22:31.000Z",
+      "modified": "2026-11-27T11:22:31.000Z",
+      "headers": [],
+      "tests": []
+    },
+    {
+      "_id": "794d19a0-4af4-4b2f-8bbe-061b3a380efd",
+      "colId": "618a8b8b-0ae7-4b94-ba4f-29916b6f198c",
+      "containerId": "6dc28575-5e42-45f9-9049-4f1ffd668a57",
+      "name": "Processar fila manualmente",
+      "url": "{{url_consultas}}/eventos/processar",
+      "method": "POST",
+      "sortNum": 80000,
+      "created": "2026-11-27T11:22:31.000Z",
+      "modified": "2026-11-27T11:22:31.000Z",
+      "headers": [],
+      "tests": []
+    }
+  ],
+  "ref": "clinica-veterinaria"
+}

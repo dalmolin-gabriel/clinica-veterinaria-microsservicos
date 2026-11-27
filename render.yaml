@@ -1,0 +1,56 @@
+services:
+  - type: web
+    name: clinica-tutores
+    runtime: python
+    plan: free
+    rootDir: servico_tutores
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app --workers 1 --threads 4 --bind 0.0.0.0:$PORT
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.7
+
+  - type: web
+    name: clinica-pets
+    runtime: python
+    plan: free
+    rootDir: servico_pets
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app --workers 1 --threads 4 --bind 0.0.0.0:$PORT
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.7
+      - key: TUTORES_URL
+        sync: false
+      - key: TEMPO_LIMITE
+        value: "30"
+
+  - type: web
+    name: clinica-veterinarios
+    runtime: python
+    plan: free
+    rootDir: servico_veterinarios
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app --workers 1 --threads 4 --bind 0.0.0.0:$PORT
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.7
+
+  - type: web
+    name: clinica-consultas
+    runtime: python
+    plan: free
+    rootDir: servico_consultas
+    buildCommand: pip install -r requirements.txt
+    startCommand: gunicorn app:app --workers 1 --threads 4 --bind 0.0.0.0:$PORT
+    envVars:
+      - key: PYTHON_VERSION
+        value: 3.12.7
+      - key: TUTORES_URL
+        sync: false
+      - key: PETS_URL
+        sync: false
+      - key: VETERINARIOS_URL
+        sync: false
+      - key: TEMPO_LIMITE
+        value: "30"
